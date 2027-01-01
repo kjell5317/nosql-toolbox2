@@ -12,12 +12,12 @@
   "dependencies": {
     "@astrojs/check": "^0.9.12",
     "@astrojs/react": "^6.0.1",
-    "@astrojs/sitemap": "^3.7.6",
+    "@astrojs/sitemap": "^3.7.8",
     "@hyperjump/json-schema": "^1.18.1",
     "@tailwindcss/vite": "^4.3.5",
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "astro": "^7.4.13",
+    "astro": "^7.5.4",
     "d3": "^7.9.2",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
@@ -26,8 +26,8 @@
   },
   "devDependencies": {
     "@types/d3": "^7.4.3",
-    "@playwright/test": "^1.65.1",
+    "@playwright/test": "^1.66.1",
     "@types/node": "^24.13.3",
-    "daisyui": "^5.8.1"
+    "daisyui": "^5.8.3"
   }
 }
